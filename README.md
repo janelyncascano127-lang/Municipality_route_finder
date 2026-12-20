@@ -121,21 +121,22 @@ CONTRIBUTIONS.md    record of each member's contributions
 ```
 
 
-
 ## Screenshots
 
-**BFS route**
+Screenshots from running the app on a phone. These use different trips from the examples in section 5, so the numbers are different, but they come from the same program.
+
+**BFS route:** Municipal Hall to UEP Main Gate (4 edges)
 
 ![BFS route](bfs-route.jpg)
 
-**DFS route**
+**DFS route:** Provincial Capitol to Bus Terminal (7 edges)
 
 ![DFS route](dfs-route.jpg)
 
-**No route exists**
+**No route exists:** Municipal Hall to Barangay Hall East
 
 ![No route](no-route.jpg)
 
-**Unknown location**
+**Unknown location:** an unknown name is rejected and the program asks again
 
 ![Unknown location](unknown-route.jpg)
