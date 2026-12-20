@@ -1,0 +1,39 @@
+{
+  "municipality": "Catarman, Northern Samar (simplified town-center model)",
+  "nodes": [
+    "Municipal Hall", "Public Plaza", "Parish Church", "Public Market",
+    "Bus Terminal", "UEP Main Gate", "UEP Library", "UEP Administration Building",
+    "District Hospital", "Rural Health Unit", "Police Station", "Fire Station",
+    "National High School", "Elementary School", "Sports Complex",
+    "Airport Junction", "Provincial Capitol", "Pier", "Riverside Park",
+    "Barangay Hall East", "Barangay Chapel East"
+  ],
+  "edges": [
+    ["Municipal Hall", "Public Plaza"],
+    ["Municipal Hall", "Police Station"],
+    ["Municipal Hall", "Provincial Capitol"],
+    ["Public Plaza", "Parish Church"],
+    ["Public Plaza", "Public Market"],
+    ["Public Plaza", "Fire Station"],
+    ["Parish Church", "Elementary School"],
+    ["Public Market", "Bus Terminal"],
+    ["Public Market", "Riverside Park"],
+    ["Bus Terminal", "Airport Junction"],
+    ["Bus Terminal", "Pier"],
+    ["Bus Terminal", "UEP Main Gate"],
+    ["UEP Main Gate", "UEP Administration Building"],
+    ["UEP Main Gate", "Airport Junction"],
+    ["UEP Administration Building", "UEP Library"],
+    ["UEP Library", "Sports Complex"],
+    ["Sports Complex", "National High School"],
+    ["National High School", "Elementary School"],
+    ["National High School", "Rural Health Unit"],
+    ["Rural Health Unit", "District Hospital"],
+    ["District Hospital", "Police Station"],
+    ["District Hospital", "Airport Junction"],
+    ["Provincial Capitol", "Fire Station"],
+    ["Provincial Capitol", "Riverside Park"],
+    ["Pier", "Riverside Park"],
+    ["Barangay Hall East", "Barangay Chapel East"]
+  ]
+}
