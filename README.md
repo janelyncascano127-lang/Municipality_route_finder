@@ -119,3 +119,23 @@ data/graph.json     municipality data (nodes and edges)
 tests/              unit tests
 CONTRIBUTIONS.md    record of each member's contributions
 ```
+
+
+
+## Screenshots
+
+**BFS route**
+
+![BFS route](bfs-route.jpg)
+
+**DFS route**
+
+![DFS route](dfs-route.jpg)
+
+**No route exists**
+
+![No route](no-route.jpg)
+
+**Unknown location**
+
+![Unknown location](unknown-route.jpg)
